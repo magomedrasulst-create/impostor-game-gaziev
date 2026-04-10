@@ -1,0 +1,1003 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+	<title>be1.ru</title>
+</head>
+<body>
+<p>&lt;!DOCTYPE html&gt;<br />
+&lt;html lang=&quot;ru&quot;&gt;<br />
+&lt;head&gt;<br />
+&nbsp; &lt;meta charset=&quot;UTF-8&quot; /&gt;<br />
+&nbsp; &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot; /&gt;<br />
+&nbsp; &lt;title&gt;Impostor One Phone&lt;/title&gt;<br />
+&nbsp; &lt;style&gt;<br />
+&nbsp; &nbsp; :root {<br />
+&nbsp; &nbsp; &nbsp; --bg1: #0f172a;<br />
+&nbsp; &nbsp; &nbsp; --bg2: #111827;<br />
+&nbsp; &nbsp; &nbsp; --card: rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; --card-strong: rgba(255,255,255,0.12);<br />
+&nbsp; &nbsp; &nbsp; --text: #f8fafc;<br />
+&nbsp; &nbsp; &nbsp; --muted: #cbd5e1;<br />
+&nbsp; &nbsp; &nbsp; --accent: #8b5cf6;<br />
+&nbsp; &nbsp; &nbsp; --accent-2: #06b6d4;<br />
+&nbsp; &nbsp; &nbsp; --success: #22c55e;<br />
+&nbsp; &nbsp; &nbsp; --danger: #ef4444;<br />
+&nbsp; &nbsp; &nbsp; --warning: #f59e0b;<br />
+&nbsp; &nbsp; &nbsp; --shadow: 0 18px 45px rgba(0,0,0,0.35);<br />
+&nbsp; &nbsp; &nbsp; --radius: 22px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; * {<br />
+&nbsp; &nbsp; &nbsp; box-sizing: border-box;<br />
+&nbsp; &nbsp; &nbsp; -webkit-tap-highlight-color: transparent;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; html, body {<br />
+&nbsp; &nbsp; &nbsp; margin: 0;<br />
+&nbsp; &nbsp; &nbsp; padding: 0;<br />
+&nbsp; &nbsp; &nbsp; min-height: 100%;<br />
+&nbsp; &nbsp; &nbsp; font-family: Inter, Arial, sans-serif;<br />
+&nbsp; &nbsp; &nbsp; color: var(--text);<br />
+&nbsp; &nbsp; &nbsp; background:<br />
+&nbsp; &nbsp; &nbsp; &nbsp; radial-gradient(circle at top left, rgba(139,92,246,0.25), transparent 32%),<br />
+&nbsp; &nbsp; &nbsp; &nbsp; radial-gradient(circle at top right, rgba(6,182,212,0.18), transparent 28%),<br />
+&nbsp; &nbsp; &nbsp; &nbsp; linear-gradient(135deg, var(--bg1), var(--bg2));<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; body {<br />
+&nbsp; &nbsp; &nbsp; padding: 16px;<br />
+&nbsp; &nbsp; &nbsp; display: flex;<br />
+&nbsp; &nbsp; &nbsp; justify-content: center;<br />
+&nbsp; &nbsp; &nbsp; align-items: flex-start;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .app {<br />
+&nbsp; &nbsp; &nbsp; width: 100%;<br />
+&nbsp; &nbsp; &nbsp; max-width: 760px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .panel {<br />
+&nbsp; &nbsp; &nbsp; background: var(--card);<br />
+&nbsp; &nbsp; &nbsp; backdrop-filter: blur(16px);<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; border-radius: var(--radius);<br />
+&nbsp; &nbsp; &nbsp; box-shadow: var(--shadow);<br />
+&nbsp; &nbsp; &nbsp; overflow: hidden;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .header {<br />
+&nbsp; &nbsp; &nbsp; padding: 24px 22px 12px;<br />
+&nbsp; &nbsp; &nbsp; text-align: center;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .title {<br />
+&nbsp; &nbsp; &nbsp; font-size: 34px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 900;<br />
+&nbsp; &nbsp; &nbsp; letter-spacing: 0.3px;<br />
+&nbsp; &nbsp; &nbsp; margin: 0;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .subtitle {<br />
+&nbsp; &nbsp; &nbsp; margin: 8px 0 0;<br />
+&nbsp; &nbsp; &nbsp; color: var(--muted);<br />
+&nbsp; &nbsp; &nbsp; font-size: 15px;<br />
+&nbsp; &nbsp; &nbsp; line-height: 1.45;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .content {<br />
+&nbsp; &nbsp; &nbsp; padding: 18px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .grid {<br />
+&nbsp; &nbsp; &nbsp; display: grid;<br />
+&nbsp; &nbsp; &nbsp; gap: 14px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .grid-2 {<br />
+&nbsp; &nbsp; &nbsp; grid-template-columns: 1fr;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; @media (min-width: 640px) {<br />
+&nbsp; &nbsp; &nbsp; .grid-2 {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; grid-template-columns: 1fr 1fr;<br />
+&nbsp; &nbsp; &nbsp; }<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .field {<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.04);<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; border-radius: 18px;<br />
+&nbsp; &nbsp; &nbsp; padding: 14px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .field label {<br />
+&nbsp; &nbsp; &nbsp; display: block;<br />
+&nbsp; &nbsp; &nbsp; font-size: 14px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 700;<br />
+&nbsp; &nbsp; &nbsp; margin-bottom: 8px;<br />
+&nbsp; &nbsp; &nbsp; color: #e2e8f0;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; select,<br />
+&nbsp; &nbsp; input[type=&quot;number&quot;],<br />
+&nbsp; &nbsp; input[type=&quot;checkbox&quot;] {<br />
+&nbsp; &nbsp; &nbsp; width: 100%;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; select,<br />
+&nbsp; &nbsp; input[type=&quot;number&quot;] {<br />
+&nbsp; &nbsp; &nbsp; border: none;<br />
+&nbsp; &nbsp; &nbsp; outline: none;<br />
+&nbsp; &nbsp; &nbsp; border-radius: 14px;<br />
+&nbsp; &nbsp; &nbsp; padding: 13px 14px;<br />
+&nbsp; &nbsp; &nbsp; font-size: 16px;<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.95);<br />
+&nbsp; &nbsp; &nbsp; color: #0f172a;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 600;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .check-row {<br />
+&nbsp; &nbsp; &nbsp; display: flex;<br />
+&nbsp; &nbsp; &nbsp; align-items: center;<br />
+&nbsp; &nbsp; &nbsp; justify-content: space-between;<br />
+&nbsp; &nbsp; &nbsp; gap: 12px;<br />
+&nbsp; &nbsp; &nbsp; min-height: 52px;<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.05);<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; border-radius: 16px;<br />
+&nbsp; &nbsp; &nbsp; padding: 12px 14px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .check-row span {<br />
+&nbsp; &nbsp; &nbsp; font-size: 15px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 600;<br />
+&nbsp; &nbsp; &nbsp; color: #e5e7eb;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .switch {<br />
+&nbsp; &nbsp; &nbsp; position: relative;<br />
+&nbsp; &nbsp; &nbsp; width: 54px;<br />
+&nbsp; &nbsp; &nbsp; height: 30px;<br />
+&nbsp; &nbsp; &nbsp; display: inline-block;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .switch input {<br />
+&nbsp; &nbsp; &nbsp; display: none;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .slider {<br />
+&nbsp; &nbsp; &nbsp; position: absolute;<br />
+&nbsp; &nbsp; &nbsp; inset: 0;<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.16);<br />
+&nbsp; &nbsp; &nbsp; border-radius: 999px;<br />
+&nbsp; &nbsp; &nbsp; cursor: pointer;<br />
+&nbsp; &nbsp; &nbsp; transition: .25s;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .slider:before {<br />
+&nbsp; &nbsp; &nbsp; content: &quot;&quot;;<br />
+&nbsp; &nbsp; &nbsp; position: absolute;<br />
+&nbsp; &nbsp; &nbsp; width: 24px;<br />
+&nbsp; &nbsp; &nbsp; height: 24px;<br />
+&nbsp; &nbsp; &nbsp; left: 3px;<br />
+&nbsp; &nbsp; &nbsp; top: 3px;<br />
+&nbsp; &nbsp; &nbsp; border-radius: 50%;<br />
+&nbsp; &nbsp; &nbsp; background: white;<br />
+&nbsp; &nbsp; &nbsp; transition: .25s;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .switch input:checked + .slider {<br />
+&nbsp; &nbsp; &nbsp; background: linear-gradient(90deg, var(--accent), var(--accent-2));<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .switch input:checked + .slider:before {<br />
+&nbsp; &nbsp; &nbsp; transform: translateX(24px);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .actions {<br />
+&nbsp; &nbsp; &nbsp; display: grid;<br />
+&nbsp; &nbsp; &nbsp; gap: 12px;<br />
+&nbsp; &nbsp; &nbsp; margin-top: 18px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .btn-row {<br />
+&nbsp; &nbsp; &nbsp; display: grid;<br />
+&nbsp; &nbsp; &nbsp; gap: 12px;<br />
+&nbsp; &nbsp; &nbsp; grid-template-columns: 1fr;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; @media (min-width: 520px) {<br />
+&nbsp; &nbsp; &nbsp; .btn-row {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; grid-template-columns: 1fr 1fr;<br />
+&nbsp; &nbsp; &nbsp; }<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; button {<br />
+&nbsp; &nbsp; &nbsp; border: none;<br />
+&nbsp; &nbsp; &nbsp; outline: none;<br />
+&nbsp; &nbsp; &nbsp; cursor: pointer;<br />
+&nbsp; &nbsp; &nbsp; border-radius: 16px;<br />
+&nbsp; &nbsp; &nbsp; padding: 15px 16px;<br />
+&nbsp; &nbsp; &nbsp; font-size: 16px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 800;<br />
+&nbsp; &nbsp; &nbsp; color: white;<br />
+&nbsp; &nbsp; &nbsp; transition: transform .12s ease, opacity .2s ease, filter .2s ease;<br />
+&nbsp; &nbsp; &nbsp; box-shadow: 0 10px 25px rgba(0,0,0,0.24);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; button:active {<br />
+&nbsp; &nbsp; &nbsp; transform: scale(0.985);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .btn-primary {<br />
+&nbsp; &nbsp; &nbsp; background: linear-gradient(135deg, var(--accent), var(--accent-2));<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .btn-success {<br />
+&nbsp; &nbsp; &nbsp; background: linear-gradient(135deg, #16a34a, #22c55e);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .btn-danger {<br />
+&nbsp; &nbsp; &nbsp; background: linear-gradient(135deg, #dc2626, #ef4444);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .btn-warning {<br />
+&nbsp; &nbsp; &nbsp; background: linear-gradient(135deg, #d97706, #f59e0b);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .btn-soft {<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; color: #f8fafc;<br />
+&nbsp; &nbsp; &nbsp; box-shadow: none;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .hidden {<br />
+&nbsp; &nbsp; &nbsp; display: none !important;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .game-card {<br />
+&nbsp; &nbsp; &nbsp; padding: 20px;<br />
+&nbsp; &nbsp; &nbsp; text-align: center;<br />
+&nbsp; &nbsp; &nbsp; background:<br />
+&nbsp; &nbsp; &nbsp; &nbsp; linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03));<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; border-radius: 24px;<br />
+&nbsp; &nbsp; &nbsp; min-height: 360px;<br />
+&nbsp; &nbsp; &nbsp; display: flex;<br />
+&nbsp; &nbsp; &nbsp; flex-direction: column;<br />
+&nbsp; &nbsp; &nbsp; justify-content: center;<br />
+&nbsp; &nbsp; &nbsp; gap: 16px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .pill-row {<br />
+&nbsp; &nbsp; &nbsp; display: flex;<br />
+&nbsp; &nbsp; &nbsp; flex-wrap: wrap;<br />
+&nbsp; &nbsp; &nbsp; justify-content: center;<br />
+&nbsp; &nbsp; &nbsp; gap: 8px;<br />
+&nbsp; &nbsp; &nbsp; margin-bottom: 4px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .pill {<br />
+&nbsp; &nbsp; &nbsp; padding: 8px 12px;<br />
+&nbsp; &nbsp; &nbsp; font-size: 13px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 800;<br />
+&nbsp; &nbsp; &nbsp; border-radius: 999px;<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; color: #e2e8f0;<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.07);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .big {<br />
+&nbsp; &nbsp; &nbsp; font-size: 34px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 900;<br />
+&nbsp; &nbsp; &nbsp; line-height: 1.15;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .medium {<br />
+&nbsp; &nbsp; &nbsp; font-size: 20px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 800;<br />
+&nbsp; &nbsp; &nbsp; line-height: 1.3;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .muted {<br />
+&nbsp; &nbsp; &nbsp; color: var(--muted);<br />
+&nbsp; &nbsp; &nbsp; line-height: 1.5;<br />
+&nbsp; &nbsp; &nbsp; font-size: 15px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .word-box {<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; border-radius: 22px;<br />
+&nbsp; &nbsp; &nbsp; padding: 24px 18px;<br />
+&nbsp; &nbsp; &nbsp; word-break: break-word;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .word {<br />
+&nbsp; &nbsp; &nbsp; font-size: 32px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 900;<br />
+&nbsp; &nbsp; &nbsp; line-height: 1.15;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .role-good {<br />
+&nbsp; &nbsp; &nbsp; color: #86efac;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .role-bad {<br />
+&nbsp; &nbsp; &nbsp; color: #fca5a5;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .footer-note {<br />
+&nbsp; &nbsp; &nbsp; margin-top: 14px;<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.05);<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.07);<br />
+&nbsp; &nbsp; &nbsp; border-radius: 18px;<br />
+&nbsp; &nbsp; &nbsp; padding: 14px;<br />
+&nbsp; &nbsp; &nbsp; color: #dbeafe;<br />
+&nbsp; &nbsp; &nbsp; font-size: 14px;<br />
+&nbsp; &nbsp; &nbsp; line-height: 1.5;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .history {<br />
+&nbsp; &nbsp; &nbsp; margin-top: 18px;<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.05);<br />
+&nbsp; &nbsp; &nbsp; border-radius: 18px;<br />
+&nbsp; &nbsp; &nbsp; padding: 14px;<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.07);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .history h3 {<br />
+&nbsp; &nbsp; &nbsp; margin: 0 0 10px;<br />
+&nbsp; &nbsp; &nbsp; font-size: 16px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .history-list {<br />
+&nbsp; &nbsp; &nbsp; display: grid;<br />
+&nbsp; &nbsp; &nbsp; gap: 10px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .history-item {<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.05);<br />
+&nbsp; &nbsp; &nbsp; border-radius: 14px;<br />
+&nbsp; &nbsp; &nbsp; padding: 12px;<br />
+&nbsp; &nbsp; &nbsp; font-size: 14px;<br />
+&nbsp; &nbsp; &nbsp; color: #e5e7eb;<br />
+&nbsp; &nbsp; &nbsp; line-height: 1.45;<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.06);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .mini-stats {<br />
+&nbsp; &nbsp; &nbsp; display: grid;<br />
+&nbsp; &nbsp; &nbsp; gap: 10px;<br />
+&nbsp; &nbsp; &nbsp; grid-template-columns: repeat(2, 1fr);<br />
+&nbsp; &nbsp; &nbsp; margin-top: 14px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; @media (min-width: 560px) {<br />
+&nbsp; &nbsp; &nbsp; .mini-stats {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; grid-template-columns: repeat(4, 1fr);<br />
+&nbsp; &nbsp; &nbsp; }<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .stat {<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.05);<br />
+&nbsp; &nbsp; &nbsp; border-radius: 16px;<br />
+&nbsp; &nbsp; &nbsp; padding: 12px;<br />
+&nbsp; &nbsp; &nbsp; text-align: center;<br />
+&nbsp; &nbsp; &nbsp; border: 1px solid rgba(255,255,255,0.06);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .stat .n {<br />
+&nbsp; &nbsp; &nbsp; font-size: 22px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 900;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .stat .l {<br />
+&nbsp; &nbsp; &nbsp; margin-top: 4px;<br />
+&nbsp; &nbsp; &nbsp; font-size: 12px;<br />
+&nbsp; &nbsp; &nbsp; color: var(--muted);<br />
+&nbsp; &nbsp; &nbsp; font-weight: 700;<br />
+&nbsp; &nbsp; &nbsp; text-transform: uppercase;<br />
+&nbsp; &nbsp; &nbsp; letter-spacing: .5px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .timer {<br />
+&nbsp; &nbsp; &nbsp; font-size: 42px;<br />
+&nbsp; &nbsp; &nbsp; font-weight: 900;<br />
+&nbsp; &nbsp; &nbsp; letter-spacing: 1px;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .divider {<br />
+&nbsp; &nbsp; &nbsp; height: 1px;<br />
+&nbsp; &nbsp; &nbsp; background: rgba(255,255,255,0.08);<br />
+&nbsp; &nbsp; &nbsp; margin: 16px 0;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; .center {<br />
+&nbsp; &nbsp; &nbsp; text-align: center;<br />
+&nbsp; &nbsp; }<br />
+&nbsp; &lt;/style&gt;<br />
+&lt;/head&gt;<br />
+&lt;body&gt;<br />
+&nbsp; &lt;div class=&quot;app&quot;&gt;<br />
+&nbsp; &nbsp; &lt;div class=&quot;panel&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &lt;div class=&quot;header&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;h1 class=&quot;title&quot;&gt;Impostor &bull; One Phone&lt;/h1&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;p class=&quot;subtitle&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Один телефон, один impostor, красивые категории и удобная передача устройства по кругу.<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;/p&gt;<br />
+&nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &lt;div class=&quot;content&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;!-- SETUP --&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;section id=&quot;setupScreen&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;grid grid-2&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;field&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;label for=&quot;category&quot;&gt;Категория&lt;/label&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;select id=&quot;category&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;option value=&quot;football&quot;&gt;Футбол&lt;/option&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;option value=&quot;movieCharacters&quot;&gt;Персонажи&lt;/option&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;option value=&quot;cartoonCharacters&quot;&gt;Персонажи мультфильмов&lt;/option&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;option value=&quot;popularPeople&quot;&gt;Популярные люди&lt;/option&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;option value=&quot;brands&quot;&gt;Марки&lt;/option&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;option value=&quot;random&quot;&gt;Рандом&lt;/option&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/select&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;field&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;label for=&quot;players&quot;&gt;Количество игроков&lt;/label&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;input id=&quot;players&quot; type=&quot;number&quot; min=&quot;3&quot; max=&quot;20&quot; value=&quot;5&quot; /&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;grid&quot; style=&quot;margin-top:14px;&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;check-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span&gt;Включить таймер обсуждения&lt;/span&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;label class=&quot;switch&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;input type=&quot;checkbox&quot; id=&quot;timerEnabled&quot; checked /&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;slider&quot;&gt;&lt;/span&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/label&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;field&quot; id=&quot;timerField&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;label for=&quot;timerMinutes&quot;&gt;Таймер (минуты)&lt;/label&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;input id=&quot;timerMinutes&quot; type=&quot;number&quot; min=&quot;1&quot; max=&quot;20&quot; value=&quot;2&quot; /&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;check-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span&gt;Показывать категорию игрокам&lt;/span&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;label class=&quot;switch&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;input type=&quot;checkbox&quot; id=&quot;showCategoryToPlayers&quot; checked /&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;slider&quot;&gt;&lt;/span&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/label&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;check-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span&gt;Разрешить подсказку impostor в конце&lt;/span&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;label class=&quot;switch&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;input type=&quot;checkbox&quot; id=&quot;allowLastGuess&quot; checked /&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;span class=&quot;slider&quot;&gt;&lt;/span&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/label&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;mini-stats&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;stat&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;n&quot;&gt;6&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;l&quot;&gt;Категорий&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;stat&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;n&quot;&gt;150+&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;l&quot;&gt;Слов&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;stat&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;n&quot;&gt;1&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;l&quot;&gt;Телефон&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;stat&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;n&quot;&gt;&infin;&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;l&quot;&gt;Веселья&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;actions&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-primary&quot; id=&quot;startBtn&quot;&gt;Начать игру&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;footer-note&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Как играть: нажимаешь старт, передаёшь телефон по очереди. Каждый игрок открывает свою роль и передаёт дальше. Один человек &mdash; impostor и не знает слово.<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;history&quot; id=&quot;historyBox&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;h3&gt;История последних раундов&lt;/h3&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;history-list&quot; id=&quot;historyList&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;history-item&quot;&gt;История пока пустая. Сыграй первый раунд.&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;/section&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;!-- PASS SCREEN --&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;section id=&quot;passScreen&quot; class=&quot;hidden&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;game-card&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill&quot; id=&quot;roundBadge&quot;&gt;Раунд&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill&quot; id=&quot;playerBadge&quot;&gt;Игрок&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;big&quot; id=&quot;passTitle&quot;&gt;Передай телефон&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;muted&quot; id=&quot;passText&quot;&gt;Никто не должен смотреть в экран.&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;btn-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-primary&quot; id=&quot;readyBtn&quot;&gt;Игрок готов&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-soft&quot; id=&quot;cancelToMenuBtn&quot;&gt;В меню&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;/section&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;!-- ROLE SCREEN --&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;section id=&quot;roleScreen&quot; class=&quot;hidden&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;game-card&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill&quot; id=&quot;rolePlayerBadge&quot;&gt;Игрок&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill&quot; id=&quot;roleCategoryBadge&quot;&gt;Категория&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;medium&quot; id=&quot;roleInstruction&quot;&gt;Нажми, чтобы посмотреть роль&lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div id=&quot;hiddenRoleState&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-warning&quot; id=&quot;showRoleBtn&quot;&gt;Показать роль&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div id=&quot;revealedRoleState&quot; class=&quot;hidden&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;word-box&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;word&quot; id=&quot;roleWord&quot;&gt;&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;muted&quot; id=&quot;roleHint&quot; style=&quot;margin-top:10px;&quot;&gt;&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;btn-row&quot; style=&quot;margin-top: 12px;&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-soft&quot; id=&quot;hideRoleBtn&quot;&gt;Скрыть&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-success&quot; id=&quot;nextPlayerBtn&quot;&gt;Передать дальше&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;/section&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;!-- DISCUSSION SCREEN --&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;section id=&quot;discussionScreen&quot; class=&quot;hidden&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;game-card&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill&quot;&gt;Обсуждение&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill&quot; id=&quot;discussionCategoryBadge&quot;&gt;Категория&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;medium&quot;&gt;Все роли розданы&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;muted&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Теперь игроки называют ассоциации, обсуждают и пытаются вычислить impostor.<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div id=&quot;timerBlock&quot; class=&quot;hidden&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;divider&quot;&gt;&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;muted&quot;&gt;Осталось времени&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;timer&quot; id=&quot;timerText&quot;&gt;02:00&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;btn-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-warning&quot; id=&quot;pauseTimerBtn&quot;&gt;Пауза&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-soft&quot; id=&quot;resetTimerBtn&quot;&gt;Сброс&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;btn-row&quot; style=&quot;margin-top: 12px;&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-primary&quot; id=&quot;finishRoundBtn&quot;&gt;Завершить раунд&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-soft&quot; id=&quot;revealHostBtn&quot;&gt;Показать ведущему&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div id=&quot;hostInfoBox&quot; class=&quot;hidden&quot; class=&quot;center&quot;&gt;&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;/section&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &lt;!-- RESULT SCREEN --&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;section id=&quot;resultScreen&quot; class=&quot;hidden&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;game-card&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill&quot;&gt;Итоги раунда&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;pill&quot; id=&quot;resultCategoryBadge&quot;&gt;Категория&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;word-box&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;muted&quot;&gt;Слово&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;word&quot; id=&quot;finalWord&quot;&gt;&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;muted&quot; style=&quot;margin-top: 10px;&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Impostor: игрок &lt;span id=&quot;finalImpostor&quot;&gt;&lt;/span&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div id=&quot;lastGuessBox&quot; class=&quot;hidden&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;divider&quot;&gt;&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;medium&quot;&gt;Последний шанс impostor&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;muted&quot;&gt;Пусть попробует угадать слово перед раскрытием результата.&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;btn-row&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-primary&quot; id=&quot;newRoundBtn&quot;&gt;Новый раунд&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;button class=&quot;btn-soft&quot; id=&quot;menuBtn&quot;&gt;В меню&lt;/button&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;/section&gt;<br />
+&nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &lt;/div&gt;</p>
+
+<p>&nbsp; &lt;script&gt;<br />
+&nbsp; &nbsp; const WORDS = {<br />
+&nbsp; &nbsp; &nbsp; football: [<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Месси&quot;, &quot;Роналду&quot;, &quot;Неймар&quot;, &quot;Холанд&quot;, &quot;Мбаппе&quot;, &quot;Салах&quot;, &quot;Левандовски&quot;, &quot;Беллингем&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Винисиус&quot;, &quot;Модрич&quot;, &quot;Роналдиньо&quot;, &quot;Зидан&quot;, &quot;Пике&quot;, &quot;Иньеста&quot;, &quot;Хави&quot;, &quot;Ламин Ямаль&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Барселона&quot;, &quot;Реал Мадрид&quot;, &quot;Манчестер Сити&quot;, &quot;Ливерпуль&quot;, &quot;Арсенал&quot;, &quot;Челси&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Манчестер Юнайтед&quot;, &quot;Бавария&quot;, &quot;ПСЖ&quot;, &quot;Ювентус&quot;, &quot;Милан&quot;, &quot;Интер&quot;, &quot;Тоттенхэм&quot;, &quot;Аякс&quot;<br />
+&nbsp; &nbsp; &nbsp; ],<br />
+&nbsp; &nbsp; &nbsp; movieCharacters: [<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Железный человек&quot;, &quot;Человек-паук&quot;, &quot;Бэтмен&quot;, &quot;Супермен&quot;, &quot;Тор&quot;, &quot;Локи&quot;, &quot;Халк&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Доктор Стрэндж&quot;, &quot;Дэдпул&quot;, &quot;Росомаха&quot;, &quot;Харли Квинн&quot;, &quot;Джокер&quot;, &quot;Танос&quot;, &quot;Флэш&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Аквамен&quot;, &quot;Веном&quot;, &quot;Капитан Америка&quot;, &quot;Черная пантера&quot;, &quot;Грут&quot;, &quot;Дарт Вейдер&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Гарри Поттер&quot;, &quot;Гермиона&quot;, &quot;Джон Уик&quot;, &quot;Шерлок&quot;, &quot;Доктор Кто&quot;, &quot;Одиннадцатый&quot;<br />
+&nbsp; &nbsp; &nbsp; ],<br />
+&nbsp; &nbsp; &nbsp; cartoonCharacters: [<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Шрек&quot;, &quot;Ослик&quot;, &quot;Губка Боб&quot;, &quot;Патрик&quot;, &quot;Том&quot;, &quot;Джерри&quot;, &quot;Микки Маус&quot;, &quot;Миньон&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Кот в сапогах&quot;, &quot;Симба&quot;, &quot;Олаф&quot;, &quot;Эльза&quot;, &quot;Рапунцель&quot;, &quot;Моана&quot;, &quot;Вуди&quot;, &quot;Базз Лайтер&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Панда По&quot;, &quot;Алекс&quot;, &quot;Марти&quot;, &quot;Глория&quot;, &quot;Мелман&quot;, &quot;Лунтик&quot;, &quot;Крош&quot;, &quot;Нюша&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Волк&quot;, &quot;Заяц&quot;, &quot;Молния Маккуин&quot;, &quot;Скуби-Ду&quot;, &quot;Багз Банни&quot;, &quot;Чебурашка&quot;<br />
+&nbsp; &nbsp; &nbsp; ],<br />
+&nbsp; &nbsp; &nbsp; popularPeople: [<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;MrBeast&quot;, &quot;Mamix&quot;, &quot;HiMan&quot;, &quot;Evelone&quot;, &quot;A4&quot;, &quot;PewDiePie&quot;, &quot;IShowSpeed&quot;, &quot;Kai Cenat&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Ninja&quot;, &quot;xQc&quot;, &quot;Buster&quot;, &quot;Mellstroy&quot;, &quot;S1mple&quot;, &quot;donk&quot;, &quot;m0NESY&quot;, &quot;NiKo&quot;, &quot;ZywOo&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Faker&quot;, &quot;Khabib&quot;, &quot;Моргенштерн&quot;, &quot;Егорик&quot;, &quot;Даня Милохин&quot;, &quot;Cristiano Ronaldo&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Lionel Messi&quot;, &quot;Asmongold&quot;, &quot;Pokimane&quot;, &quot;Shroud&quot;, &quot;Tarik&quot;, &quot;Ibai&quot;, &quot;Rubius&quot;<br />
+&nbsp; &nbsp; &nbsp; ],<br />
+&nbsp; &nbsp; &nbsp; brands: [<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Nike&quot;, &quot;Adidas&quot;, &quot;Puma&quot;, &quot;Apple&quot;, &quot;Samsung&quot;, &quot;Xiaomi&quot;, &quot;BMW&quot;, &quot;Mercedes&quot;, &quot;Audi&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Toyota&quot;, &quot;Tesla&quot;, &quot;Ferrari&quot;, &quot;Lamborghini&quot;, &quot;McDonald&#39;s&quot;, &quot;KFC&quot;, &quot;Burger King&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Coca-Cola&quot;, &quot;Pepsi&quot;, &quot;Red Bull&quot;, &quot;Gucci&quot;, &quot;Louis Vuitton&quot;, &quot;Zara&quot;, &quot;H&amp;M&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &quot;Rolex&quot;, &quot;Netflix&quot;, &quot;YouTube&quot;, &quot;TikTok&quot;, &quot;PlayStation&quot;, &quot;Nintendo&quot;, &quot;Starbucks&quot;<br />
+&nbsp; &nbsp; &nbsp; ]<br />
+&nbsp; &nbsp; };</p>
+
+<p>&nbsp; &nbsp; const CATEGORY_NAMES = {<br />
+&nbsp; &nbsp; &nbsp; football: &quot;Футбол&quot;,<br />
+&nbsp; &nbsp; &nbsp; movieCharacters: &quot;Персонажи&quot;,<br />
+&nbsp; &nbsp; &nbsp; cartoonCharacters: &quot;Мультперсонажи&quot;,<br />
+&nbsp; &nbsp; &nbsp; popularPeople: &quot;Популярные люди&quot;,<br />
+&nbsp; &nbsp; &nbsp; brands: &quot;Марки&quot;<br />
+&nbsp; &nbsp; };</p>
+
+<p>&nbsp; &nbsp; const setupScreen = document.getElementById(&quot;setupScreen&quot;);<br />
+&nbsp; &nbsp; const passScreen = document.getElementById(&quot;passScreen&quot;);<br />
+&nbsp; &nbsp; const roleScreen = document.getElementById(&quot;roleScreen&quot;);<br />
+&nbsp; &nbsp; const discussionScreen = document.getElementById(&quot;discussionScreen&quot;);<br />
+&nbsp; &nbsp; const resultScreen = document.getElementById(&quot;resultScreen&quot;);</p>
+
+<p>&nbsp; &nbsp; const categoryInput = document.getElementById(&quot;category&quot;);<br />
+&nbsp; &nbsp; const playersInput = document.getElementById(&quot;players&quot;);<br />
+&nbsp; &nbsp; const timerEnabledInput = document.getElementById(&quot;timerEnabled&quot;);<br />
+&nbsp; &nbsp; const timerMinutesInput = document.getElementById(&quot;timerMinutes&quot;);<br />
+&nbsp; &nbsp; const timerField = document.getElementById(&quot;timerField&quot;);<br />
+&nbsp; &nbsp; const showCategoryToPlayersInput = document.getElementById(&quot;showCategoryToPlayers&quot;);<br />
+&nbsp; &nbsp; const allowLastGuessInput = document.getElementById(&quot;allowLastGuess&quot;);</p>
+
+<p>&nbsp; &nbsp; const passTitle = document.getElementById(&quot;passTitle&quot;);<br />
+&nbsp; &nbsp; const passText = document.getElementById(&quot;passText&quot;);<br />
+&nbsp; &nbsp; const roundBadge = document.getElementById(&quot;roundBadge&quot;);<br />
+&nbsp; &nbsp; const playerBadge = document.getElementById(&quot;playerBadge&quot;);</p>
+
+<p>&nbsp; &nbsp; const rolePlayerBadge = document.getElementById(&quot;rolePlayerBadge&quot;);<br />
+&nbsp; &nbsp; const roleCategoryBadge = document.getElementById(&quot;roleCategoryBadge&quot;);<br />
+&nbsp; &nbsp; const roleWord = document.getElementById(&quot;roleWord&quot;);<br />
+&nbsp; &nbsp; const roleHint = document.getElementById(&quot;roleHint&quot;);<br />
+&nbsp; &nbsp; const hiddenRoleState = document.getElementById(&quot;hiddenRoleState&quot;);<br />
+&nbsp; &nbsp; const revealedRoleState = document.getElementById(&quot;revealedRoleState&quot;);</p>
+
+<p>&nbsp; &nbsp; const discussionCategoryBadge = document.getElementById(&quot;discussionCategoryBadge&quot;);<br />
+&nbsp; &nbsp; const timerBlock = document.getElementById(&quot;timerBlock&quot;);<br />
+&nbsp; &nbsp; const timerText = document.getElementById(&quot;timerText&quot;);<br />
+&nbsp; &nbsp; const hostInfoBox = document.getElementById(&quot;hostInfoBox&quot;);</p>
+
+<p>&nbsp; &nbsp; const resultCategoryBadge = document.getElementById(&quot;resultCategoryBadge&quot;);<br />
+&nbsp; &nbsp; const finalWord = document.getElementById(&quot;finalWord&quot;);<br />
+&nbsp; &nbsp; const finalImpostor = document.getElementById(&quot;finalImpostor&quot;);<br />
+&nbsp; &nbsp; const lastGuessBox = document.getElementById(&quot;lastGuessBox&quot;);</p>
+
+<p>&nbsp; &nbsp; const historyList = document.getElementById(&quot;historyList&quot;);</p>
+
+<p>&nbsp; &nbsp; let game = {<br />
+&nbsp; &nbsp; &nbsp; round: 1,<br />
+&nbsp; &nbsp; &nbsp; totalPlayers: 5,<br />
+&nbsp; &nbsp; &nbsp; currentPlayer: 1,<br />
+&nbsp; &nbsp; &nbsp; impostorPlayer: 1,<br />
+&nbsp; &nbsp; &nbsp; selectedCategoryKey: &quot;football&quot;,<br />
+&nbsp; &nbsp; &nbsp; selectedCategoryName: &quot;Футбол&quot;,<br />
+&nbsp; &nbsp; &nbsp; selectedWord: &quot;&quot;,<br />
+&nbsp; &nbsp; &nbsp; timerEnabled: true,<br />
+&nbsp; &nbsp; &nbsp; timerMinutes: 2,<br />
+&nbsp; &nbsp; &nbsp; showCategoryToPlayers: true,<br />
+&nbsp; &nbsp; &nbsp; allowLastGuess: true<br />
+&nbsp; &nbsp; };</p>
+
+<p>&nbsp; &nbsp; let timerInterval = null;<br />
+&nbsp; &nbsp; let timerRemaining = 0;<br />
+&nbsp; &nbsp; let timerPaused = false;</p>
+
+<p>&nbsp; &nbsp; function randomItem(arr) {<br />
+&nbsp; &nbsp; &nbsp; return arr[Math.floor(Math.random() * arr.length)];<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function getRandomCategoryKey() {<br />
+&nbsp; &nbsp; &nbsp; const keys = Object.keys(WORDS);<br />
+&nbsp; &nbsp; &nbsp; return randomItem(keys);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function switchScreen(screen) {<br />
+&nbsp; &nbsp; &nbsp; [setupScreen, passScreen, roleScreen, discussionScreen, resultScreen].forEach(s =&gt; {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; s.classList.add(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; &nbsp; });<br />
+&nbsp; &nbsp; &nbsp; screen.classList.remove(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function updateTimerVisibility() {<br />
+&nbsp; &nbsp; &nbsp; timerField.classList.toggle(&quot;hidden&quot;, !timerEnabledInput.checked);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function startGame() {<br />
+&nbsp; &nbsp; &nbsp; const totalPlayers = parseInt(playersInput.value, 10);<br />
+&nbsp; &nbsp; &nbsp; const timerMinutes = parseInt(timerMinutesInput.value, 10);<br />
+&nbsp; &nbsp; &nbsp; let category = categoryInput.value;</p>
+
+<p>&nbsp; &nbsp; &nbsp; if (isNaN(totalPlayers) || totalPlayers &lt; 3 || totalPlayers &gt; 20) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; alert(&quot;Количество игроков должно быть от 3 до 20.&quot;);<br />
+&nbsp; &nbsp; &nbsp; &nbsp; return;<br />
+&nbsp; &nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; &nbsp; if (timerEnabledInput.checked &amp;&amp; (isNaN(timerMinutes) || timerMinutes &lt; 1 || timerMinutes &gt; 20)) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; alert(&quot;Таймер должен быть от 1 до 20 минут.&quot;);<br />
+&nbsp; &nbsp; &nbsp; &nbsp; return;<br />
+&nbsp; &nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; &nbsp; if (category === &quot;random&quot;) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; category = getRandomCategoryKey();<br />
+&nbsp; &nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; &nbsp; game.totalPlayers = totalPlayers;<br />
+&nbsp; &nbsp; &nbsp; game.currentPlayer = 1;<br />
+&nbsp; &nbsp; &nbsp; game.impostorPlayer = Math.floor(Math.random() * totalPlayers) + 1;<br />
+&nbsp; &nbsp; &nbsp; game.selectedCategoryKey = category;<br />
+&nbsp; &nbsp; &nbsp; game.selectedCategoryName = CATEGORY_NAMES[category];<br />
+&nbsp; &nbsp; &nbsp; game.selectedWord = randomItem(WORDS[category]);<br />
+&nbsp; &nbsp; &nbsp; game.timerEnabled = timerEnabledInput.checked;<br />
+&nbsp; &nbsp; &nbsp; game.timerMinutes = timerEnabledInput.checked ? timerMinutes : 0;<br />
+&nbsp; &nbsp; &nbsp; game.showCategoryToPlayers = showCategoryToPlayersInput.checked;<br />
+&nbsp; &nbsp; &nbsp; game.allowLastGuess = allowLastGuessInput.checked;</p>
+
+<p>&nbsp; &nbsp; &nbsp; stopTimer();<br />
+&nbsp; &nbsp; &nbsp; openPassScreen();<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function openPassScreen() {<br />
+&nbsp; &nbsp; &nbsp; roundBadge.textContent = `Раунд ${game.round}`;<br />
+&nbsp; &nbsp; &nbsp; playerBadge.textContent = `Игрок ${game.currentPlayer}/${game.totalPlayers}`;<br />
+&nbsp; &nbsp; &nbsp; passTitle.textContent = `Передай телефон игроку ${game.currentPlayer}`;<br />
+&nbsp; &nbsp; &nbsp; passText.textContent = &quot;Убедитесь, что остальные не смотрят в экран.&quot;;<br />
+&nbsp; &nbsp; &nbsp; switchScreen(passScreen);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function openRoleScreen() {<br />
+&nbsp; &nbsp; &nbsp; rolePlayerBadge.textContent = `Игрок ${game.currentPlayer}`;<br />
+&nbsp; &nbsp; &nbsp; roleCategoryBadge.textContent = game.showCategoryToPlayers<br />
+&nbsp; &nbsp; &nbsp; &nbsp; ? `Категория: ${game.selectedCategoryName}`<br />
+&nbsp; &nbsp; &nbsp; &nbsp; : &quot;Категория скрыта&quot;;</p>
+
+<p>&nbsp; &nbsp; &nbsp; hiddenRoleState.classList.remove(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; &nbsp; revealedRoleState.classList.add(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; &nbsp; switchScreen(roleScreen);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function showRole() {<br />
+&nbsp; &nbsp; &nbsp; if (game.currentPlayer === game.impostorPlayer) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; roleWord.textContent = &quot;ТЫ IMPOSTOR&quot;;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; roleWord.className = &quot;word role-bad&quot;;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; roleHint.textContent = &quot;Ты не знаешь слово. Слушай других и не спались.&quot;;<br />
+&nbsp; &nbsp; &nbsp; } else {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; roleWord.textContent = game.selectedWord;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; roleWord.className = &quot;word role-good&quot;;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; roleHint.textContent = &quot;Запомни слово и не давай слишком палевую подсказку.&quot;;<br />
+&nbsp; &nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; &nbsp; hiddenRoleState.classList.add(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; &nbsp; revealedRoleState.classList.remove(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function hideRole() {<br />
+&nbsp; &nbsp; &nbsp; hiddenRoleState.classList.remove(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; &nbsp; revealedRoleState.classList.add(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function nextPlayer() {<br />
+&nbsp; &nbsp; &nbsp; if (game.currentPlayer &lt; game.totalPlayers) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; game.currentPlayer += 1;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; openPassScreen();<br />
+&nbsp; &nbsp; &nbsp; } else {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; openDiscussionScreen();<br />
+&nbsp; &nbsp; &nbsp; }<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function openDiscussionScreen() {<br />
+&nbsp; &nbsp; &nbsp; discussionCategoryBadge.textContent = `Категория: ${game.selectedCategoryName}`;<br />
+&nbsp; &nbsp; &nbsp; hostInfoBox.classList.add(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; &nbsp; hostInfoBox.innerHTML = &quot;&quot;;<br />
+&nbsp; &nbsp; &nbsp; switchScreen(discussionScreen);</p>
+
+<p>&nbsp; &nbsp; &nbsp; if (game.timerEnabled) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; timerBlock.classList.remove(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; &nbsp; &nbsp; timerRemaining = game.timerMinutes * 60;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; timerPaused = false;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; updateTimerText();<br />
+&nbsp; &nbsp; &nbsp; &nbsp; startTimer();<br />
+&nbsp; &nbsp; &nbsp; } else {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; timerBlock.classList.add(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; &nbsp; }<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function startTimer() {<br />
+&nbsp; &nbsp; &nbsp; stopTimer();<br />
+&nbsp; &nbsp; &nbsp; timerInterval = setInterval(() =&gt; {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; if (!timerPaused) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; timerRemaining--;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; updateTimerText();</p>
+
+<p>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; if (timerRemaining &lt;= 0) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; stopTimer();<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; timerText.textContent = &quot;00:00&quot;;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; alert(&quot;Время вышло!&quot;);<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; }<br />
+&nbsp; &nbsp; &nbsp; &nbsp; }<br />
+&nbsp; &nbsp; &nbsp; }, 1000);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function stopTimer() {<br />
+&nbsp; &nbsp; &nbsp; if (timerInterval) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; clearInterval(timerInterval);<br />
+&nbsp; &nbsp; &nbsp; &nbsp; timerInterval = null;<br />
+&nbsp; &nbsp; &nbsp; }<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function updateTimerText() {<br />
+&nbsp; &nbsp; &nbsp; const minutes = Math.floor(Math.max(timerRemaining, 0) / 60);<br />
+&nbsp; &nbsp; &nbsp; const seconds = Math.max(timerRemaining, 0) % 60;<br />
+&nbsp; &nbsp; &nbsp; timerText.textContent = `${String(minutes).padStart(2, &quot;0&quot;)}:${String(seconds).padStart(2, &quot;0&quot;)}`;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function togglePauseTimer() {<br />
+&nbsp; &nbsp; &nbsp; timerPaused = !timerPaused;<br />
+&nbsp; &nbsp; &nbsp; document.getElementById(&quot;pauseTimerBtn&quot;).textContent = timerPaused ? &quot;Продолжить&quot; : &quot;Пауза&quot;;<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function resetTimer() {<br />
+&nbsp; &nbsp; &nbsp; timerRemaining = game.timerMinutes * 60;<br />
+&nbsp; &nbsp; &nbsp; timerPaused = false;<br />
+&nbsp; &nbsp; &nbsp; document.getElementById(&quot;pauseTimerBtn&quot;).textContent = &quot;Пауза&quot;;<br />
+&nbsp; &nbsp; &nbsp; updateTimerText();<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function revealForHost() {<br />
+&nbsp; &nbsp; &nbsp; const html = `<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;divider&quot;&gt;&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;word-box&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;muted&quot;&gt;Информация для ведущего&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;medium&quot; style=&quot;margin-top:8px;&quot;&gt;Слово: ${escapeHtml(game.selectedWord)}&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;muted&quot; style=&quot;margin-top:8px;&quot;&gt;Impostor: игрок ${game.impostorPlayer}&lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; `;<br />
+&nbsp; &nbsp; &nbsp; hostInfoBox.innerHTML = html;<br />
+&nbsp; &nbsp; &nbsp; hostInfoBox.classList.toggle(&quot;hidden&quot;);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function finishRound() {<br />
+&nbsp; &nbsp; &nbsp; stopTimer();</p>
+
+<p>&nbsp; &nbsp; &nbsp; finalWord.textContent = game.selectedWord;<br />
+&nbsp; &nbsp; &nbsp; finalImpostor.textContent = game.impostorPlayer;<br />
+&nbsp; &nbsp; &nbsp; resultCategoryBadge.textContent = `Категория: ${game.selectedCategoryName}`;<br />
+&nbsp; &nbsp; &nbsp; lastGuessBox.classList.toggle(&quot;hidden&quot;, !game.allowLastGuess);</p>
+
+<p>&nbsp; &nbsp; &nbsp; saveRoundToHistory();<br />
+&nbsp; &nbsp; &nbsp; renderHistory();<br />
+&nbsp; &nbsp; &nbsp; switchScreen(resultScreen);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function newRound() {<br />
+&nbsp; &nbsp; &nbsp; game.round += 1;<br />
+&nbsp; &nbsp; &nbsp; game.currentPlayer = 1;<br />
+&nbsp; &nbsp; &nbsp; game.impostorPlayer = Math.floor(Math.random() * game.totalPlayers) + 1;</p>
+
+<p>&nbsp; &nbsp; &nbsp; let category = categoryInput.value;<br />
+&nbsp; &nbsp; &nbsp; if (category === &quot;random&quot;) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; category = getRandomCategoryKey();<br />
+&nbsp; &nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; &nbsp; game.selectedCategoryKey = category;<br />
+&nbsp; &nbsp; &nbsp; game.selectedCategoryName = CATEGORY_NAMES[category];<br />
+&nbsp; &nbsp; &nbsp; game.selectedWord = randomItem(WORDS[category]);<br />
+&nbsp; &nbsp; &nbsp; game.timerEnabled = timerEnabledInput.checked;<br />
+&nbsp; &nbsp; &nbsp; game.timerMinutes = timerEnabledInput.checked ? parseInt(timerMinutesInput.value, 10) || 2 : 0;<br />
+&nbsp; &nbsp; &nbsp; game.showCategoryToPlayers = showCategoryToPlayersInput.checked;<br />
+&nbsp; &nbsp; &nbsp; game.allowLastGuess = allowLastGuessInput.checked;</p>
+
+<p>&nbsp; &nbsp; &nbsp; openPassScreen();<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function menu() {<br />
+&nbsp; &nbsp; &nbsp; stopTimer();<br />
+&nbsp; &nbsp; &nbsp; switchScreen(setupScreen);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function saveRoundToHistory() {<br />
+&nbsp; &nbsp; &nbsp; const item = {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; round: game.round,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; category: game.selectedCategoryName,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; word: game.selectedWord,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; impostor: game.impostorPlayer,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; players: game.totalPlayers,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; time: new Date().toLocaleTimeString(&quot;ru-RU&quot;, {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; hour: &quot;2-digit&quot;,<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; minute: &quot;2-digit&quot;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; })<br />
+&nbsp; &nbsp; &nbsp; };</p>
+
+<p>&nbsp; &nbsp; &nbsp; const history = JSON.parse(localStorage.getItem(&quot;impostor_history_v2&quot;) || &quot;[]&quot;);<br />
+&nbsp; &nbsp; &nbsp; history.unshift(item);<br />
+&nbsp; &nbsp; &nbsp; localStorage.setItem(&quot;impostor_history_v2&quot;, JSON.stringify(history.slice(0, 8)));<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function renderHistory() {<br />
+&nbsp; &nbsp; &nbsp; const history = JSON.parse(localStorage.getItem(&quot;impostor_history_v2&quot;) || &quot;[]&quot;);</p>
+
+<p>&nbsp; &nbsp; &nbsp; if (!history.length) {<br />
+&nbsp; &nbsp; &nbsp; &nbsp; historyList.innerHTML = `&lt;div class=&quot;history-item&quot;&gt;История пока пустая. Сыграй первый раунд.&lt;/div&gt;`;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; return;<br />
+&nbsp; &nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; &nbsp; historyList.innerHTML = history.map(item =&gt; `<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;div class=&quot;history-item&quot;&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &lt;strong&gt;Раунд ${item.round}&lt;/strong&gt; &bull; ${item.time}&lt;br&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Категория: ${escapeHtml(item.category)}&lt;br&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Слово: ${escapeHtml(item.word)}&lt;br&gt;<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; Impostor: игрок ${item.impostor} из ${item.players}<br />
+&nbsp; &nbsp; &nbsp; &nbsp; &lt;/div&gt;<br />
+&nbsp; &nbsp; &nbsp; `).join(&quot;&quot;);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; function escapeHtml(str) {<br />
+&nbsp; &nbsp; &nbsp; return String(str)<br />
+&nbsp; &nbsp; &nbsp; &nbsp; .replaceAll(&quot;&amp;&quot;, &quot;&amp;amp;&quot;)<br />
+&nbsp; &nbsp; &nbsp; &nbsp; .replaceAll(&quot;&lt;&quot;, &quot;&amp;lt;&quot;)<br />
+&nbsp; &nbsp; &nbsp; &nbsp; .replaceAll(&quot;&gt;&quot;, &quot;&amp;gt;&quot;)<br />
+&nbsp; &nbsp; &nbsp; &nbsp; .replaceAll(&#39;&quot;&#39;, &quot;&amp;quot;&quot;)<br />
+&nbsp; &nbsp; &nbsp; &nbsp; .replaceAll(&quot;&#39;&quot;, &quot;&amp;#039;&quot;);<br />
+&nbsp; &nbsp; }</p>
+
+<p>&nbsp; &nbsp; document.getElementById(&quot;startBtn&quot;).addEventListener(&quot;click&quot;, startGame);<br />
+&nbsp; &nbsp; document.getElementById(&quot;readyBtn&quot;).addEventListener(&quot;click&quot;, openRoleScreen);<br />
+&nbsp; &nbsp; document.getElementById(&quot;showRoleBtn&quot;).addEventListener(&quot;click&quot;, showRole);<br />
+&nbsp; &nbsp; document.getElementById(&quot;hideRoleBtn&quot;).addEventListener(&quot;click&quot;, hideRole);<br />
+&nbsp; &nbsp; document.getElementById(&quot;nextPlayerBtn&quot;).addEventListener(&quot;click&quot;, nextPlayer);<br />
+&nbsp; &nbsp; document.getElementById(&quot;cancelToMenuBtn&quot;).addEventListener(&quot;click&quot;, menu);<br />
+&nbsp; &nbsp; document.getElementById(&quot;finishRoundBtn&quot;).addEventListener(&quot;click&quot;, finishRound);<br />
+&nbsp; &nbsp; document.getElementById(&quot;revealHostBtn&quot;).addEventListener(&quot;click&quot;, revealForHost);<br />
+&nbsp; &nbsp; document.getElementById(&quot;newRoundBtn&quot;).addEventListener(&quot;click&quot;, newRound);<br />
+&nbsp; &nbsp; document.getElementById(&quot;menuBtn&quot;).addEventListener(&quot;click&quot;, menu);<br />
+&nbsp; &nbsp; document.getElementById(&quot;pauseTimerBtn&quot;).addEventListener(&quot;click&quot;, togglePauseTimer);<br />
+&nbsp; &nbsp; document.getElementById(&quot;resetTimerBtn&quot;).addEventListener(&quot;click&quot;, resetTimer);<br />
+&nbsp; &nbsp; timerEnabledInput.addEventListener(&quot;change&quot;, updateTimerVisibility);</p>
+
+<p>&nbsp; &nbsp; updateTimerVisibility();<br />
+&nbsp; &nbsp; renderHistory();<br />
+&nbsp; &lt;/script&gt;<br />
+&lt;/body&gt;<br />
+&lt;/html&gt;</p>
+</body>
+</html>
